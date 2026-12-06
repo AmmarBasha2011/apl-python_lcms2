@@ -1,0 +1,20 @@
+{
+  "name": "python_lcms2",
+  "package": "python-lcms2",
+  "version": "1.0.0",
+  "title": "مكتبة python_lcms2 — مكتبة lcms2 للغة APL للغة APL",
+  "description": "مكتبة lcms2 للغة APL. كلمات عربية للغة APL تلف حزمة lcms2.",
+  "entry": "python_lcms2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-lcms2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_lcms2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_lcms2"
+}
