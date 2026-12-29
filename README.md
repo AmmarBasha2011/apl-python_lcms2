@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة python_lcms2 للغة APL
 
 مكتبة lcms2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lcms2`.
